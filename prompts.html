@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI+Design Prompt Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='10' y='42' fill='white' font-family='Arial,sans-serif' font-size='26' font-weight='700'%3EAI%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#promptCards">Skip to prompts</a>
+
+    <div class="preview-bar">
+      <span>DESN 374 · Prompt library</span>
+      <span>Copy into ChatGPT, Claude, Gemini, or OpenCode</span>
+    </div>
+
+    <header class="topbar">
+      <a class="mark" href="index.html">AI+Design</a>
+      <nav aria-label="Page shortcuts">
+        <a href="index.html#overview">Workflow</a>
+        <a href="prompts.html" aria-current="page">Prompts</a>
+        <a href="index.html#publish-submit">Submit</a>
+      </nav>
+      <span class="vol">S26 · Week 09</span>
+    </header>
+
+    <main class="prompts-page">
+      <header class="prompts-hero">
+        <p class="kicker">Prompt library</p>
+        <h1>AI+Design <i>Prompt Library</i></h1>
+        <p class="subtitle">Use these prompts at the right moment in the workflow. View a prompt, copy it, then paste it into the tool you are using.</p>
+      </header>
+
+      <section class="phase-strip" aria-label="Workflow phase color key">
+        <article data-phase="start">
+          <span>Green / Start here</span>
+          <strong>Orient</strong>
+          <p>Interview and clarify the project.</p>
+        </article>
+        <article data-phase="build">
+          <span>Orange / Build</span>
+          <strong>Shape</strong>
+          <p>Check files, set direction, and draft.</p>
+        </article>
+        <article data-phase="revise">
+          <span>Red / Revise</span>
+          <strong>Pressure Test</strong>
+          <p>Find gaps and fix the site.</p>
+        </article>
+        <article data-phase="deliver">
+          <span>Blue / Delivery</span>
+          <strong>Submit</strong>
+          <p>Publish, test, and submit links.</p>
+        </article>
+      </section>
+
+      <section class="prompt-library prompt-library-page" aria-labelledby="promptLibraryTitle">
+        <div class="prompt-library-header">
+          <p class="kicker">All prompts</p>
+          <h2 id="promptLibraryTitle">Open each prompt inside its card.</h2>
+        </div>
+        <div id="promptCards" class="prompt-cards"></div>
+      </section>
+    </main>
+
+    <p id="copyStatus" class="copy-status" role="status" aria-live="polite"></p>
+
+    <script src="script.js"></script>
+  </body>
+</html>

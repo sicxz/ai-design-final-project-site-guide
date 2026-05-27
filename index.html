@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI+Design Project Site Builder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='10' y='42' fill='white' font-family='Arial,sans-serif' font-size='26' font-weight='700'%3EAI%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#stepContent">Skip to step content</a>
+
+    <div class="preview-bar">
+      <span>DESN 374 · Final assignment guide</span>
+      <span>Static GitHub Pages workflow</span>
+    </div>
+
+    <header class="topbar">
+      <span class="mark">AI+Design</span>
+      <nav aria-label="Page shortcuts">
+        <a href="#overview">Workflow</a>
+        <a href="prompts.html">Prompts</a>
+        <a href="#publish-submit">Submit</a>
+      </nav>
+      <span class="vol">S26 · Week 09</span>
+    </header>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div>
+          <p class="kicker">Final assignment guide</p>
+          <h1>AI+Design Project <i>Site Builder</i></h1>
+          <p class="subtitle">Follow the steps to turn your research, process, final outcome, and reflection into a live project site: case study, portfolio piece, process share, and product highlight.</p>
+        </div>
+        <p class="status-pill">Minimum one-page site. Multi-page allowed.</p>
+      </div>
+    </header>
+
+    <section class="phase-strip" aria-label="Workflow phase color key">
+      <article data-phase="start">
+        <span>Green / Start here</span>
+        <strong>Orient</strong>
+        <p>Understand, organize, and interview.</p>
+      </article>
+      <article data-phase="build">
+        <span>Orange / Build</span>
+        <strong>Shape</strong>
+        <p>Direct, gather, and draft the site.</p>
+      </article>
+      <article data-phase="revise">
+        <span>Red / Revise</span>
+        <strong>Pressure Test</strong>
+        <p>Check accuracy, evidence, and design.</p>
+      </article>
+      <article data-phase="deliver">
+        <span>Blue / Delivery</span>
+        <strong>Submit</strong>
+        <p>Publish, test, and turn in the links.</p>
+      </article>
+    </section>
+
+    <div class="layout">
+      <nav class="sidebar" aria-label="Workflow steps">
+        <div class="sidebar-heading">
+          <p class="kicker">Workflow</p>
+          <h2>Steps</h2>
+        </div>
+        <div id="stepNav" class="step-nav"></div>
+        <div class="progress-tools">
+          <p id="progressSummary" class="progress-summary" aria-live="polite"></p>
+          <button id="resetProgress" class="ghost-button" type="button">Reset progress</button>
+        </div>
+      </nav>
+
+      <main id="stepContent" class="step-panel" tabindex="-1"></main>
+
+      <aside class="prompt-library" aria-labelledby="promptLibraryTitle">
+        <div class="prompt-library-header">
+          <p class="kicker">Prompt library</p>
+          <h2 id="promptLibraryTitle">View and copy the prompt for the step you are working on.</h2>
+        </div>
+        <div id="promptCards" class="prompt-cards"></div>
+      </aside>
+    </div>
+
+    <p id="copyStatus" class="copy-status" role="status" aria-live="polite"></p>
+
+    <script src="script.js"></script>
+  </body>
+</html>
